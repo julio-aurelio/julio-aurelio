@@ -9,7 +9,7 @@
 Desenvolvimento de Sistemas no **SENAI** · Itapeva-SP
 
 <a href="https://portfolio-links-iota.vercel.app/"><img src="https://img.shields.io/badge/Portfólio-c6ff3d?style=for-the-badge&logo=googlechrome&logoColor=0a0a0b" alt="Portfólio"></a>
-<a href="https://www.linkedin.com/in/julio-aurelio-souza/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/julio-aurelio-souza/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40IDJIMy42QTEuNiAxLjYgMCAwIDAgMiAzLjZ2MTYuOEExLjYgMS42IDAgMCAwIDMuNiAyMmgxNi44YTEuNiAxLjYgMCAwIDAgMS42LTEuNlYzLjZBMS42IDEuNiAwIDAgMCAyMC40IDJ6TTggMTlINVY5LjVoM3pNNi41IDguMmExLjcgMS43IDAgMSAxIDAtMy41IDEuNyAxLjcgMCAwIDEgMCAzLjV6TTE5IDE5aC0zdi00LjZjMC0xLjEgMC0yLjUtMS41LTIuNVMxMi43IDEzIDEyLjcgMTQuM1YxOWgtM1Y5LjVoMi44djEuM2guMWEzLjEgMy4xIDAgMCAxIDIuOC0xLjVjMyAwIDMuNiAyIDMuNiA0LjZ6Ii8%2BPC9zdmc%2B" alt="LinkedIn"></a>
 <a href="https://www.instagram.com/julio.exe67/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 <a href="mailto:aureliojulio03@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
 
@@ -17,18 +17,18 @@ Desenvolvimento de Sistemas no **SENAI** · Itapeva-SP
 
 ---
 
-## 👨‍💻 Sobre mim
+## <img src="https://api.iconify.design/lucide/user.svg?color=%2384cc16" height="24" alt=""> Sobre mim
 
-Faço sistemas web de ponta a ponta: interface, API, banco de dados e deploy. Tudo sob a supervisão rigorosa de um gato. 🐱
+Faço sistemas web de ponta a ponta: interface, API, banco de dados e deploy. Tudo sob a supervisão rigorosa de um gato. <img src="https://api.iconify.design/lucide/cat.svg?color=%2384cc16" height="16" alt="">
 
-- 🧪 Criei o **[Arlyze](https://arlyze.vercel.app)**, meu produto de TCC: uma plataforma de Química com tabela periódica interativa, moléculas em 3D, dicionário químico e uma IA que monta atividades com questões do ENEM.
-- 🏫 Desenvolvo e mantenho **sistemas para clientes reais**, como gestão de materiais escolares, biblioteca e um ponto de venda (PDV). Os repositórios são privados.
-- ♿ Me importo com **acessibilidade e inclusão**: jogos de matemática para alunos neurodivergentes, VLibras no Arlyze e sites que funcionam bem no celular.
-- 🌐 Conheça meus projetos em **[portfolio-links-iota.vercel.app](https://portfolio-links-iota.vercel.app/)**.
+- <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%2384cc16" height="16" alt=""> Criei o **[Arlyze](https://arlyze.vercel.app)**, meu produto de TCC: uma plataforma de Química com tabela periódica interativa, moléculas em 3D, dicionário químico e uma IA que monta atividades com questões do ENEM.
+- <img src="https://api.iconify.design/lucide/school.svg?color=%2384cc16" height="16" alt=""> Desenvolvo e mantenho **sistemas para clientes reais**, como gestão de materiais escolares, biblioteca e um ponto de venda (PDV). Os repositórios são privados.
+- <img src="https://api.iconify.design/lucide/accessibility.svg?color=%2384cc16" height="16" alt=""> Me importo com **acessibilidade e inclusão**: jogos de matemática para alunos neurodivergentes, VLibras no Arlyze e sites que funcionam bem no celular.
+- <img src="https://api.iconify.design/lucide/globe.svg?color=%2384cc16" height="16" alt=""> Conheça meus projetos em **[portfolio-links-iota.vercel.app](https://portfolio-links-iota.vercel.app/)**.
 
 ---
 
-## 🛠️ Tecnologias
+## <img src="https://api.iconify.design/lucide/code-xml.svg?color=%2384cc16" height="24" alt=""> Tecnologias
 
 **Front-end**
 <p>
@@ -69,14 +69,14 @@ Faço sistemas web de ponta a ponta: interface, API, banco de dados e deploy. Tu
 
 ---
 
-## ⭐ Projetos em destaque
+## <img src="https://api.iconify.design/lucide/star.svg?color=%2384cc16" height="24" alt=""> Projetos em destaque
 
-### 🧪 Arlyze: meu produto de TCC
+### <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%2384cc16" height="20" alt=""> Arlyze: meu produto de TCC
 Plataforma de Química com tabela periódica interativa, visualizador 3D de moléculas, dicionário químico e a **Arly**, uma IA que cria atividades com questões do ENEM. Tem VLibras e modo leve para computadores mais fracos.
 
-**[🔗 Acessar o Arlyze](https://arlyze.vercel.app)**
+**[<img src="https://api.iconify.design/lucide/external-link.svg?color=%2384cc16" height="16" alt=""> Acessar o Arlyze](https://arlyze.vercel.app)**
 
-### ⚗️ Série de jogos de Química (TCC)
+### <img src="https://api.iconify.design/lucide/atom.svg?color=%2384cc16" height="20" alt=""> Série de jogos de Química (TCC)
 Jogos educativos com moléculas em **3D (Three.js)** e dados reais da **API da PubChem**. A mascote **Arly** guia o tutorial de cada um.
 
 | Jogo | O que faz | Links |
@@ -87,7 +87,7 @@ Jogos educativos com moléculas em **3D (Three.js)** e dados reais da **API da P
 | **Que Elemento é Esse?** | Descubra o elemento pelo modelo de Bohr em 60 segundos | [Jogar](https://que-elemento-e-esse.vercel.app) · [Código](https://github.com/julio-aurelio/Que-elemento-e-esse) |
 | **Tabela Periódica Interativa** | Os 118 elementos com o modelo atômico de Bohr | [Acessar](https://tcc-tabela-periodica.vercel.app) · [Código](https://github.com/julio-aurelio/Tabela-Periodica-Interativa) |
 
-### 🚀 Outros projetos
+### <img src="https://api.iconify.design/lucide/rocket.svg?color=%2384cc16" height="20" alt=""> Outros projetos
 
 | Projeto | O que é | Feito com | Links |
 |---|---|---|---|
@@ -99,7 +99,7 @@ Jogos educativos com moléculas em **3D (Three.js)** e dados reais da **API da P
 | **Sons de Hallownest** | Quiz para celular inspirado em Hollow Knight: adivinhe pelo som | React Native · Expo | [Código](https://github.com/julio-aurelio/quiz-Sons-de-Hallownest) |
 
 <details>
-<summary><b>📂 Mais projetos</b></summary>
+<summary><b><img src="https://api.iconify.design/lucide/folder-open.svg?color=%2384cc16" height="16" alt=""> Mais projetos</b></summary>
 <br>
 
 | Projeto | Feito com | Links |
